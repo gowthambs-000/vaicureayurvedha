@@ -1,0 +1,1 @@
+https://vaicureayurvedha.netlify.app
